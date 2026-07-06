@@ -4,7 +4,7 @@ Lejiaohao Conceptual Designs (乐郊号概念设计).
 
 Conceptual engineering designs, visual planning notes, diagrams, design briefs, and related materials.
 
-This repository may contain multiple subprojects, such as Dyson-cloud components, star-lifting systems, spacecraft concepts, megastructures, habitats, and other physically constrained design studies.
+This repository may contain multiple subprojects, e.g. Dyson-cloud components, star-lifting systems, spacecraft concepts, megastructures, habitats, and other physically constrained design studies.
 
 [Work in progress. More content coming soon. Stay tuned.]
 

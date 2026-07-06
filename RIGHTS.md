@@ -18,4 +18,3 @@ Local file or folder notices may grant additional permissions for specific mater
 Commercial use, adaptations, translations, redistribution, and other permission requests may be available by separate written agreement. Contact: [algebraanalysistopology@outlook.com].
 
 Third-party materials remain under their original rights and licenses.
-
